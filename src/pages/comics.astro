@@ -1,0 +1,56 @@
+---
+
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+
+// import Navigation from '../components/Navigation.astro';
+// import Footer from '../components/Footer.astro';
+// import Header from '../components/Header.astro';
+
+
+import '../styles/global.css';
+
+const pageTitle = "Comics";
+
+// const skills = ["none, none, none", "none", "sleeping"];
+
+// const happy = true;
+// const finished = true;
+// const goal = 3;
+// const h1color = "purple";
+
+---
+
+<!-- <style is:global define:vars={{skillColor, fontWeight, textCase}}>
+
+    .skill {
+        color: var(--skillColor);
+        font-weight: var(--fontWeight);
+        text-transform: var(--textCase);
+    }
+</style> -->
+
+<BaseLayout pageTitle={pageTitle}>
+
+<section class="comics"> 
+
+<!-- <img id="jbjself" src="/self_01252024_600x600.jpg" alt="portrait of the author" />
+ -->
+<p>
+I like to draw comics. I contributed to several anthologies, mostly in the '90s. 
+More recently, I've been using a pen plotter to draw backgrounds and intricate SVG lines on paper, in support of the same hand-drawn characters I used to do.
+</p>
+
+<img src="/satisfiedtp.png" class="smallimg" alt="satisfied man" />
+<br>
+<!-- <p>Some of the publications I've self-published or contributed to:</p> -->
+<img src="/pile1_9608.jpg" class="wideimg" alt="pile of anthology comics" />
+
+
+
+  </section>
+
+
+</BaseLayout>  
+
+
